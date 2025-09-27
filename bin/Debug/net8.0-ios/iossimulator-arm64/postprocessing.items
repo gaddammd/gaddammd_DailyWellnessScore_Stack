@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <_PostProcessingItem Include="gaddammd_DailyWellnessScore_Stack.app/gaddammd_DailyWellnessScore_Stack">
+      <IsAppExtension>false</IsAppExtension>
+      <BCSymbolMapName>gaddammd_DailyWellnessScore_Stack.bcsymbolmap</BCSymbolMapName>
+      <NoDSymUtil>true</NoDSymUtil>
+      <dSYMSourcePathExists>false</dSYMSourcePathExists>
+      <NoSymbolStrip>true</NoSymbolStrip>
+      <dSYMInfoPlistRelativePath>gaddammd_DailyWellnessScore_Stack.app.dSYM\Contents\Info.plist</dSYMInfoPlistRelativePath>
+      <SymbolFile>/Users/mithilareddygaddam/Library/CloudStorage/OneDrive-UniversityofCincinnati/UC-MSIT/Fall 2025/Tech for Mobile Applications/gaddammd_DailyWellnessScore_Stack/gaddammd_DailyWellnessScore_Stack/obj/Debug/net8.0-ios/iossimulator-arm64/mtouch-symbols.list</SymbolFile>
+      <DSymName>gaddammd_DailyWellnessScore_Stack.app.dSYM</DSymName>
+      <SourceProjectPath>/Users/mithilareddygaddam/Library/CloudStorage/OneDrive-UniversityofCincinnati/UC-MSIT/Fall 2025/Tech for Mobile Applications/gaddammd_DailyWellnessScore_Stack/gaddammd_DailyWellnessScore_Stack</SourceProjectPath>
+      <IsXPCService></IsXPCService>
+    </_PostProcessingItem>
+  </ItemGroup>
+</Project>

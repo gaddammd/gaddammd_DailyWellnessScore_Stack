@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="gaddammd_DailyWellnessScore_Stack.RecommendationsPage"
+             Title="RecomPage"
+             NavigationPage.HasNavigationBar="False">
+
+    <VerticalStackLayout Spacing="20">
+            <Label
+                x:Name="LblRecommendations"
+                FontSize="30"
+                VerticalOptions="Center"
+                HorizontalOptions="Center" />
+            <Button Text="Back To Home" VerticalOptions="End"
+                HorizontalOptions="Center" Clicked="Button_Clicked" />
+            <Button Text="Back..." VerticalOptions="End"
+                HorizontalOptions="Center" Clicked="Button_Clicked_1" />
+    </VerticalStackLayout>
+</ContentPage>

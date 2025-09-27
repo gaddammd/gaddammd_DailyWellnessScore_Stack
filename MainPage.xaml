@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="gaddammd_DailyWellnessScore_Stack.MainPage"
+             Title="MainPage"
+             NavigationPage.HasNavigationBar="False">
+
+    <VerticalStackLayout Spacing="25" Margin="20">
+        <Label
+            Text="Gender selection"
+            FontSize="Body"
+            HorizontalOptions="Center"/>
+        <HorizontalStackLayout Spacing="20" HorizontalOptions="Center">
+
+        <Border x:Name="MaleBorder" Stroke="Transparent" StrokeThickness="4" WidthRequest="100" HeightRequest="100" Padding="5">
+            <Image Source="male_icon.png" Aspect="AspectFit">
+                <Image.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="MaleTapped" />
+                </Image.GestureRecognizers>
+            </Image>
+        </Border>
+
+        <Border x:Name="FemaleBorder" Stroke="Transparent" StrokeThickness="4" WidthRequest="100" HeightRequest="100" Padding="5">
+            <Image Source="female_icon.png" Aspect="AspectFit">
+                <Image.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="FemaleTapped" />
+                </Image.GestureRecognizers>
+            </Image>
+        </Border>
+
+    </HorizontalStackLayout>
+
+        <Label
+            Text="Sleep Hours (last night)"
+            HorizontalOptions="Center"
+            FontSize="Body" />
+        <Slider ThumbColor="DarkBlue"
+                x:Name="SliderSleepHours"
+                Minimum="0"
+                Maximum="12"
+                Value="7.0"/>
+        <Label HorizontalOptions="Center"
+                FontSize="Medium"
+                FontAttributes="Bold"
+                Text="{Binding
+                Source={x:Reference SliderSleepHours},
+                Path=Value,
+                StringFormat='{0:F0}'}"
+                x:Name="LblSleepHours" />
+
+        <Label
+            Text="Stress Level"
+            HorizontalOptions="Center"
+            FontSize="Body" />
+        <Slider ThumbColor="DarkBlue"
+                x:Name="SliderStressLevel"
+                Minimum="0"
+                Maximum="10"
+                Value="4" />
+        <Label HorizontalOptions="Center"
+                FontSize="Medium"
+                FontAttributes="Bold"
+                Text="{Binding
+                Source={x:Reference SliderStressLevel},
+                Path=Value,
+                StringFormat='{0:F0}'}"
+                x:Name="LblStressLevel" />
+
+        <Label
+            Text="Activity Minutes (today)"
+            HorizontalOptions="Center"
+            FontSize="Body" />
+        <Slider ThumbColor="DarkBlue"
+                x:Name="SliderActivityMinutes"
+                Minimum="0"
+                Maximum="120"
+                Value="30"/>
+        <Label HorizontalOptions="Center"
+                FontSize="Medium"
+                FontAttributes="Bold"
+                Text="{Binding
+                Source={x:Reference SliderActivityMinutes},
+                Path=Value,
+                StringFormat='{0:F0}'}"
+                x:Name="LblActivityMinutes" />
+
+        <Button Text="Get Wellness Score"
+                FontSize="20"
+                BackgroundColor="LightBlue"
+                TextColor="Black"
+                Clicked="OnCalculateButtonClicked"
+                HorizontalOptions="Center" />
+    </VerticalStackLayout>
+</ContentPage>

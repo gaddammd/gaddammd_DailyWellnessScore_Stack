@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="gaddammd_DailyWellnessScore_Stack.WellnessResultPage"
+             Title="WellnessResultPage"
+             NavigationPage.HasNavigationBar="False">
+
+    <VerticalStackLayout Spacing="20">
+        <Label
+            Text="Your Wellness Score is:"
+            FontSize="Large"
+            VerticalOptions="Center"
+            HorizontalOptions="Center" />
+        <Label
+            x:Name="LblWellnessScore"
+            FontSize="Large"
+            VerticalOptions="Center"
+            HorizontalOptions="Center" />
+
+        <Label Text=""/>
+        <Label Text=""/>
+
+        <Label Text="Your Wellness Level is:"
+            FontSize="Large"
+            VerticalOptions="Center"
+            HorizontalOptions="Center" />
+        <Label
+            x:Name="LblStatus"
+            FontSize="Large"
+            VerticalOptions="Center"
+            HorizontalOptions="Center" />   
+
+        <Label Text=""/>
+        <Label Text=""/>
+
+    
+        <Button Text="Recommendations" VerticalOptions="End"
+            HorizontalOptions="Center" Clicked="Button_Clicked" />
+        <Button Text="Back to Inputs" VerticalOptions="End"
+            HorizontalOptions="Center" Clicked="Button_Clicked_1" />
+    </VerticalStackLayout>
+</ContentPage>
